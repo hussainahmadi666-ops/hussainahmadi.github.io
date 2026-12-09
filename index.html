@@ -4,47 +4,58 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HUSSAIN GSM | Mobile Software</title>
-<meta name="description" content="Professional mobile software services, Samsung, iPhone, FRP, firmware and unlocking solutions.">
+<meta name="description" content="HUSSAIN GSM - Professional mobile software services, FRP, firmware, Samsung and iPhone solutions.">
+<title>HUSSAIN GSM | Professional Mobile Software</title>
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{font-family:Arial,sans-serif;background:#080d18;color:#fff;line-height:1.6}
-header{background:#101a2c;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;border-bottom:1px solid #233652}
-.logo{font-size:25px;font-weight:900;color:#28aaff}
+a{text-decoration:none;color:inherit}
+header{background:#101a2c;padding:17px 6%;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;border-bottom:1px solid #263c59;position:sticky;top:0;z-index:10}
+.logo{font-size:25px;font-weight:900;color:#29aaff;letter-spacing:1px}
 .logo span{color:white}
-nav a{color:#d8e4f5;text-decoration:none;margin:0 10px;font-size:14px}
-nav a:hover{color:#28aaff}
-.hero{text-align:center;padding:90px 20px 80px;background:radial-gradient(ellipse at top,#17345a,#080d18 70%)}
-.tag{color:#28aaff;font-size:13px;letter-spacing:3px;font-weight:bold}
-.hero h1{font-size:48px;margin:18px 0}
-.hero h1 span{color:#28aaff}
-.hero p{color:#b5c5dc;max-width:650px;margin:0 auto 28px}
-.btn{display:inline-block;background:#168ce0;color:white;text-decoration:none;padding:13px 25px;border-radius:8px;font-weight:bold;margin:5px}
-.btn.dark{background:#17253b;border:1px solid #38516f}
+nav{display:flex;gap:17px;flex-wrap:wrap}
+nav a{font-size:13px;color:#d7e4f5}
+nav a:hover{color:#29aaff}
+.hero{text-align:center;padding:95px 20px;background:radial-gradient(ellipse at top,#174477,#080d18 72%)}
+.tag{color:#39b7ff;font-size:12px;letter-spacing:4px;font-weight:bold}
+.hero h1{font-size:clamp(34px,7vw,58px);margin:17px 0}
+.hero h1 span{color:#29aaff}
+.hero p{color:#bdcbe0;max-width:680px;margin:0 auto 25px}
+.btn{display:inline-block;background:#168fe5;color:white;padding:12px 22px;border-radius:8px;font-weight:bold;margin:5px;border:0;cursor:pointer}
+.btn:hover{background:#0871be}
+.btn2{background:#17263c;border:1px solid #38516e}
 section{padding:65px 7%}
 .heading{text-align:center;margin-bottom:35px}
 .heading h2{font-size:30px}
-.heading p{color:#91a4bf;margin-top:8px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.item{background:#111d30;border:1px solid #243751;border-radius:13px;padding:25px;transition:.2s}
-.item:hover{transform:translateY(-5px);border-color:#168ce0}
-.symbol{font-size:32px;margin-bottom:12px}
-.item h3{color:#42b4ff;margin-bottom:8px}
-.item p{color:#a9bad0;font-size:14px}
+.heading p{color:#9eafc6;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:19px}
+.item{background:#111d30;border:1px solid #263b56;border-radius:13px;padding:24px;transition:.2s}
+.item:hover{transform:translateY(-4px);border-color:#168fe5}
+.symbol{font-size:34px;margin-bottom:12px}
+.item h3{color:#42b7ff;margin-bottom:8px;font-size:19px}
+.item p{color:#b2c0d3;font-size:14px;margin-bottom:10px}
+.price{color:#50c5ff;font-weight:bold;margin:12px 0}
 .tools{background:#0d1626}
-.contact{text-align:center;background:linear-gradient(135deg,#102c4d,#0c1422)}
-.contact p{color:#b5c5dc;margin:12px auto 20px}
-footer{text-align:center;padding:25px;color:#8295af;background:#060a12;font-size:13px}
-footer strong{color:#28aaff}
+.shop{background:#080f1d}
+.search{display:block;width:100%;max-width:480px;margin:0 auto 28px;padding:14px;border:1px solid #38516e;border-radius:9px;background:#111d30;color:white;font-size:15px;outline:none}
+.search:focus{border-color:#29aaff}
+.contact{text-align:center;background:linear-gradient(135deg,#12365c,#0c1422)}
+.contact p{color:#bdcbe0;margin:12px auto}
+footer{text-align:center;padding:25px;background:#060a12;color:#8295af;font-size:13px}
+footer strong{color:#29aaff}
+.small{font-size:12px;color:#8fa3bd}
 @media(max-width:600px){
-header{justify-content:center;text-align:center}
-nav{width:100%}
-nav a{margin:0 6px;font-size:12px}
-.hero h1{font-size:35px}
-section{padding:50px 6%}
+header{justify-content:center}
+nav{justify-content:center;gap:12px}
+nav a{font-size:12px}
+.hero{padding:70px 18px}
+section{padding:48px 6%}
 }
 </style>
 </head>
+
 <body>
 
 <header>
@@ -52,127 +63,189 @@ section{padding:50px 6%}
 <nav>
 <a href="#home">Home</a>
 <a href="#services">Services</a>
+<a href="#shop">Shop</a>
 <a href="#tools">Tools</a>
 <a href="#contact">Contact</a>
 </nav>
 </header>
 
+<main>
+
 <div class="hero" id="home">
 <div class="tag">PROFESSIONAL MOBILE SOFTWARE</div>
-<h1>Welcome to <span>HUSSAIN GSM</span></h1>
-<p>Professional mobile software solutions for Samsung, Android and iPhone. Unlocking, FRP services, firmware and software support.</p>
-<a class="btn" href="#services">Explore Services</a>
-<a class="btn dark" href="#contact">Contact Us</a>
+<h1>WELCOME TO <span>HUSSAIN GSM</span></h1>
+<p>Your trusted destination for mobile software services, Samsung and iPhone solutions, FRP, firmware and professional tools.</p>
+<a class="btn" href="#shop">Explore Store</a>
+<a class="btn btn2" href="https://wa.me/93792452021">Contact WhatsApp</a>
 </div>
 
 <section id="services">
 <div class="heading">
 <h2>Our Services</h2>
-<p>Professional software solutions for mobile devices</p>
+<p>Professional mobile software solutions</p>
 </div>
+
 <div class="grid">
 <div class="item">
 <div class="symbol">📱</div>
 <h3>Samsung Services</h3>
-<p>Samsung software support, firmware flashing and troubleshooting.</p>
+<p>Firmware flashing, software support and troubleshooting.</p>
+<a class="btn" href="https://wa.me/93792452021?text=Hello%20HUSSAIN%20GSM%2C%20I%20need%20Samsung%20services.">Order Now</a>
 </div>
+
 <div class="item">
 <div class="symbol">🍎</div>
 <h3>iPhone Services</h3>
-<p>iPhone software support, setup and troubleshooting solutions.</p>
+<p>iPhone software support, setup and troubleshooting.</p>
+<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20need%20iPhone%20services.">Order Now</a>
 </div>
+
 <div class="item">
 <div class="symbol">🔓</div>
 <h3>FRP Services</h3>
-<p>Authorized FRP troubleshooting and account recovery support.</p>
+<p>Authorized account recovery and supported FRP solutions.</p>
+<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20need%20FRP%20service.">Order Now</a>
 </div>
+
 <div class="item">
 <div class="symbol">⚡</div>
 <h3>Firmware Flashing</h3>
 <p>Android firmware installation and software updates.</p>
+<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20need%20firmware%20flashing.">Order Now</a>
 </div>
+
 <div class="item">
 <div class="symbol">🛠️</div>
 <h3>Mobile Unlocking</h3>
-<p>Supported network unlocking and mobile software solutions.</p>
+<p>Supported network unlocking and software solutions.</p>
+<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20need%20mobile%20unlocking.">Order Now</a>
 </div>
+
 <div class="item">
 <div class="symbol">💻</div>
 <h3>Software Support</h3>
 <p>Professional assistance with mobile software problems.</p>
+<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20need%20software%20support.">Order Now</a>
 </div>
+</div>
+</section>
+
+<section class="shop" id="shop">
+<div class="heading">
+<h2>Online Software Store</h2>
+<p>Choose your tool and contact us to order</p>
+</div>
+
+<input class="search" id="search" type="search" placeholder="Search tools and services...">
+
+<div class="grid" id="products">
+
+<div class="item product" data-search="unlocktool credits samsung android">
+<div class="symbol">⚡</div>
+<h3>UnlockTool</h3>
+<p>Software access and credit services.</p>
+<div class="price">Price: Contact Us</div>
+<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20want%20to%20order%20UnlockTool.">Order Now</a>
+</div>
+
+<div class="item product" data-search="chimera tool credits">
+<div class="symbol">🔧</div>
+<h3>ChimeraTool</h3>
+<p>Supported software and credit services.</p>
+<div class="price">Price: Contact Us</div>
+<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20want%20ChimeraTool.">Order Now</a>
+</div>
+
+<div class="item product" data-search="z3x samsung">
+<div class="symbol">📲</div>
+<h3>Z3X</h3>
+<p>Samsung and Android software services.</p>
+<div class="price">Price: Contact Us</div>
+<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20want%20Z3X%20services.">Order Now</a>
+</div>
+
+<div class="item product" data-search="3utools iphone">
+<div class="symbol">🍎</div>
+<h3>3uTools</h3>
+<p>iPhone management and software support.</p>
+<div class="price">Price: Contact Us</div>
+<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20want%203uTools%20services.">Order Now</a>
+</div>
+
+<div class="item product" data-search="mrt mobile software">
+<div class="symbol">🛠️</div>
+<h3>MRT</h3>
+<p>Supported mobile software operations.</p>
+<div class="price">Price: Contact Us</div>
+<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20want%20MRT%20services.">Order Now</a>
+</div>
+
+<div class="item product" data-search="odin samsung firmware">
+<div class="symbol">📡</div>
+<h3>Odin</h3>
+<p>Samsung firmware flashing support.</p>
+<div class="price">Price: Contact Us</div>
+<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20need%20Odin%20support.">Order Now</a>
+</div>
+
 </div>
 </section>
 
 <section class="tools" id="tools">
 <div class="heading">
-<h2>Supported Tools</h2>
-<p>Professional mobile software platforms</p>
+<h2>Why Choose HUSSAIN GSM?</h2>
+<p>Professional mobile software solutions</p>
 </div>
 <div class="grid">
-<div class="item"><div class="symbol">⚙️</div><h3>UnlockTool</h3><p>Mobile software services and supported operations.</p></div>
-<div class="item"><div class="symbol">🔧</div><h3>ChimeraTool</h3><p>Professional device software support.</p></div>
-<div class="item"><div class="symbol">📲</div><h3>Z3X</h3><p>Samsung and Android software solutions.</p></div>
-<div class="item"><div class="symbol">💠</div><h3>3uTools</h3><p>iPhone management and software support.</p></div>
-<div class="item"><div class="symbol">🔩</div><h3>MRT</h3><p>Supported mobile software operations.</p></div>
-<div class="item"><div class="symbol">📡</div><h3>Odin</h3><p>Samsung firmware flashing support.</p></div>
+<div class="item">
+<div class="symbol">🌍</div>
+<h3>Worldwide Support</h3>
+<p>Contact us from anywhere in the world.</p>
 </div>
-</section>
-
-<section id="shop" style="padding:60px 7%;background:#0b1424">
-  <div class="heading">
-    <h2>Online Software Store</h2>
-    <p>Select your service and order directly on WhatsApp</p>
-  </div>
-
-  <div class="grid">
-    <div class="item">
-      <div class="symbol">⚡</div>
-      <h3>UnlockTool</h3>
-      <p>Credits and software services</p>
-      <p><strong>Price: Contact Us</strong></p>
-      <a class="btn" href="https://wa.me/93792452021?text=Hello%20HUSSAIN%20GSM%2C%20I%20want%20to%20order%20UnlockTool.">Order Now</a>
-    </div>
-
-    <div class="item">
-      <div class="symbol">🔧</div>
-      <h3>ChimeraTool</h3>
-      <p>Credits and supported services</p>
-      <p><strong>Price: Contact Us</strong></p>
-      <a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20want%20ChimeraTool.">Order Now</a>
-    </div>
-
-    <div class="item">
-      <div class="symbol">📱</div>
-      <h3>Z3X</h3>
-      <p>Samsung software services</p>
-      <p><strong>Price: Contact Us</strong></p>
-      <a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20want%20Z3X.">Order Now</a>
-    </div>
-
-    <div class="item">
-      <div class="symbol">🍎</div>
-      <h3>3uTools</h3>
-      <p>iPhone software support</p>
-      <p><strong>Price: Contact Us</strong></p>
-      <a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20want%20iPhone%20software%20service.">Order Now</a>
-    </div>
-  </div>
+<div class="item">
+<div class="symbol">💬</div>
+<h3>Direct Contact</h3>
+<p>Easy ordering through WhatsApp.</p>
+</div>
+<div class="item">
+<div class="symbol">⚙️</div>
+<h3>Software Expertise</h3>
+<p>Mobile software tools and solutions.</p>
+</div>
+</div>
 </section>
 
 <section class="contact" id="contact">
 <div class="heading">
 <h2>Contact HUSSAIN GSM</h2>
-<p>Need mobile software services or tool credits?</p>
-<p>Contact us directly on WhatsApp for orders and support.</p>
-<a class="btn" href="https://wa.me/93792452021">Order on WhatsApp</a>
+<p>Have a question or want to order a service?</p>
+<p>We are ready to help you.</p>
+<a class="btn" href="https://wa.me/93792452021">Chat on WhatsApp</a>
+<p class="small">WhatsApp: +93 792 452 021</p>
 </div>
 </section>
+
+</main>
 
 <footer>
 <p>© 2026 <strong>HUSSAIN GSM</strong>. All Rights Reserved.</p>
 <p>Professional Mobile Software Solutions</p>
 </footer>
+
+<script>
+const search = document.getElementById("search");
+const products = document.querySelectorAll(".product");
+
+search.addEventListener("input", function(){
+ const value = this.value.toLowerCase().trim();
+ products.forEach(function(product){
+  product.style.display =
+   product.dataset.search.includes(value) ||
+   product.innerText.toLowerCase().includes(value)
+   ? "" : "none";
+ });
+});
+</script>
 
 </body>
 </html>
