@@ -4,8 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="HUSSAIN GSM - Professional mobile software services, FRP, firmware, Samsung and iPhone solutions.">
-<title>HUSSAIN GSM | Professional Mobile Software</title>
+<meta name="description" content="HUSSAIN GSM - Professional Mobile Software Services">
+<title>HUSSAIN GSM | Mobile Software Store</title>
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -15,10 +15,10 @@ a{text-decoration:none;color:inherit}
 header{background:#101a2c;padding:17px 6%;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;border-bottom:1px solid #263c59;position:sticky;top:0;z-index:10}
 .logo{font-size:25px;font-weight:900;color:#29aaff;letter-spacing:1px}
 .logo span{color:white}
-nav{display:flex;gap:17px;flex-wrap:wrap}
+nav{display:flex;gap:15px;flex-wrap:wrap}
 nav a{font-size:13px;color:#d7e4f5}
 nav a:hover{color:#29aaff}
-.hero{text-align:center;padding:95px 20px;background:radial-gradient(ellipse at top,#174477,#080d18 72%)}
+.hero{text-align:center;padding:90px 20px;background:radial-gradient(ellipse at top,#174477,#080d18 72%)}
 .tag{color:#39b7ff;font-size:12px;letter-spacing:4px;font-weight:bold}
 .hero h1{font-size:clamp(34px,7vw,58px);margin:17px 0}
 .hero h1 span{color:#29aaff}
@@ -39,13 +39,26 @@ section{padding:65px 7%}
 .price{color:#50c5ff;font-weight:bold;margin:12px 0}
 .tools{background:#0d1626}
 .shop{background:#080f1d}
-.search{display:block;width:100%;max-width:480px;margin:0 auto 28px;padding:14px;border:1px solid #38516e;border-radius:9px;background:#111d30;color:white;font-size:15px;outline:none}
-.search:focus{border-color:#29aaff}
+.search{display:block;width:100%;max-width:480px;margin:0 auto 28px;padding:14px;border:1px solid #38516e;border-radius:9px;background:#111d30;color:white;font-size:15px}
+.search:focus{border-color:#29aaff;outline:none}
 .contact{text-align:center;background:linear-gradient(135deg,#12365c,#0c1422)}
 .contact p{color:#bdcbe0;margin:12px auto}
 footer{text-align:center;padding:25px;background:#060a12;color:#8295af;font-size:13px}
 footer strong{color:#29aaff}
 .small{font-size:12px;color:#8fa3bd}
+
+/* ACCOUNT */
+.account-section{background:#0d1626}
+.auth-box{max-width:440px;margin:auto;padding:27px;background:#111d30;border:1px solid #263b56;border-radius:14px;text-align:center}
+.auth-box h2{color:#29aaff;margin-bottom:8px}
+.auth-box .description{color:#9eafc6;font-size:13px;margin-bottom:20px}
+.auth-box input{width:100%;padding:14px;margin:8px 0;border-radius:8px;border:1px solid #38516e;background:#080d18;color:white;font-size:15px;outline:none}
+.auth-box input:focus{border-color:#29aaff}
+.auth-box .btn{width:100%;margin:7px 0}
+.auth-message{font-size:13px;color:#50c5ff;margin-top:14px;overflow-wrap:anywhere}
+.user-status{background:#0b263e;border:1px solid #168fe5;padding:12px;border-radius:8px;margin:15px 0;color:#d7eaff;overflow-wrap:anywhere}
+.hidden{display:none!important}
+
 @media(max-width:600px){
 header{justify-content:center}
 nav{justify-content:center;gap:12px}
@@ -65,12 +78,14 @@ section{padding:48px 6%}
 <a href="#services">Services</a>
 <a href="#shop">Shop</a>
 <a href="#tools">Tools</a>
+<a href="#account">Account</a>
 <a href="#contact">Contact</a>
 </nav>
 </header>
 
 <main>
 
+<!-- HOME -->
 <div class="hero" id="home">
 <div class="tag">PROFESSIONAL MOBILE SOFTWARE</div>
 <h1>WELCOME TO <span>HUSSAIN GSM</span></h1>
@@ -79,6 +94,7 @@ section{padding:48px 6%}
 <a class="btn btn2" href="https://wa.me/93792452021">Contact WhatsApp</a>
 </div>
 
+<!-- SERVICES -->
 <section id="services">
 <div class="heading">
 <h2>Our Services</h2>
@@ -86,50 +102,53 @@ section{padding:48px 6%}
 </div>
 
 <div class="grid">
+
 <div class="item">
 <div class="symbol">📱</div>
 <h3>Samsung Services</h3>
 <p>Firmware flashing, software support and troubleshooting.</p>
-<a class="btn" href="https://wa.me/93792452021?text=Hello%20HUSSAIN%20GSM%2C%20I%20need%20Samsung%20services.">Order Now</a>
+<a class="btn" href="https://wa.me/93792452021">Order Now</a>
 </div>
 
 <div class="item">
 <div class="symbol">🍎</div>
 <h3>iPhone Services</h3>
 <p>iPhone software support, setup and troubleshooting.</p>
-<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20need%20iPhone%20services.">Order Now</a>
+<a class="btn" href="https://wa.me/93792452021">Order Now</a>
 </div>
 
 <div class="item">
 <div class="symbol">🔓</div>
 <h3>FRP Services</h3>
 <p>Authorized account recovery and supported FRP solutions.</p>
-<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20need%20FRP%20service.">Order Now</a>
+<a class="btn" href="https://wa.me/93792452021">Order Now</a>
 </div>
 
 <div class="item">
 <div class="symbol">⚡</div>
 <h3>Firmware Flashing</h3>
 <p>Android firmware installation and software updates.</p>
-<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20need%20firmware%20flashing.">Order Now</a>
+<a class="btn" href="https://wa.me/93792452021">Order Now</a>
 </div>
 
 <div class="item">
 <div class="symbol">🛠️</div>
 <h3>Mobile Unlocking</h3>
 <p>Supported network unlocking and software solutions.</p>
-<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20need%20mobile%20unlocking.">Order Now</a>
+<a class="btn" href="https://wa.me/93792452021">Order Now</a>
 </div>
 
 <div class="item">
 <div class="symbol">💻</div>
 <h3>Software Support</h3>
 <p>Professional assistance with mobile software problems.</p>
-<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20need%20software%20support.">Order Now</a>
+<a class="btn" href="https://wa.me/93792452021">Order Now</a>
 </div>
+
 </div>
 </section>
 
+<!-- SHOP -->
 <section class="shop" id="shop">
 <div class="heading">
 <h2>Online Software Store</h2>
@@ -145,7 +164,7 @@ section{padding:48px 6%}
 <h3>UnlockTool</h3>
 <p>Software access and credit services.</p>
 <div class="price">Price: Contact Us</div>
-<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20want%20to%20order%20UnlockTool.">Order Now</a>
+<a class="btn" href="https://wa.me/93792452021">Order Now</a>
 </div>
 
 <div class="item product" data-search="chimera tool credits">
@@ -153,7 +172,7 @@ section{padding:48px 6%}
 <h3>ChimeraTool</h3>
 <p>Supported software and credit services.</p>
 <div class="price">Price: Contact Us</div>
-<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20want%20ChimeraTool.">Order Now</a>
+<a class="btn" href="https://wa.me/93792452021">Order Now</a>
 </div>
 
 <div class="item product" data-search="z3x samsung">
@@ -161,7 +180,7 @@ section{padding:48px 6%}
 <h3>Z3X</h3>
 <p>Samsung and Android software services.</p>
 <div class="price">Price: Contact Us</div>
-<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20want%20Z3X%20services.">Order Now</a>
+<a class="btn" href="https://wa.me/93792452021">Order Now</a>
 </div>
 
 <div class="item product" data-search="3utools iphone">
@@ -169,7 +188,7 @@ section{padding:48px 6%}
 <h3>3uTools</h3>
 <p>iPhone management and software support.</p>
 <div class="price">Price: Contact Us</div>
-<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20want%203uTools%20services.">Order Now</a>
+<a class="btn" href="https://wa.me/93792452021">Order Now</a>
 </div>
 
 <div class="item product" data-search="mrt mobile software">
@@ -177,7 +196,7 @@ section{padding:48px 6%}
 <h3>MRT</h3>
 <p>Supported mobile software operations.</p>
 <div class="price">Price: Contact Us</div>
-<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20want%20MRT%20services.">Order Now</a>
+<a class="btn" href="https://wa.me/93792452021">Order Now</a>
 </div>
 
 <div class="item product" data-search="odin samsung firmware">
@@ -185,28 +204,32 @@ section{padding:48px 6%}
 <h3>Odin</h3>
 <p>Samsung firmware flashing support.</p>
 <div class="price">Price: Contact Us</div>
-<a class="btn" href="https://wa.me/93792452021?text=Hello%2C%20I%20need%20Odin%20support.">Order Now</a>
+<a class="btn" href="https://wa.me/93792452021">Order Now</a>
 </div>
 
 </div>
 </section>
 
+<!-- WHY US -->
 <section class="tools" id="tools">
 <div class="heading">
 <h2>Why Choose HUSSAIN GSM?</h2>
 <p>Professional mobile software solutions</p>
 </div>
+
 <div class="grid">
 <div class="item">
 <div class="symbol">🌍</div>
 <h3>Worldwide Support</h3>
 <p>Contact us from anywhere in the world.</p>
 </div>
+
 <div class="item">
 <div class="symbol">💬</div>
 <h3>Direct Contact</h3>
 <p>Easy ordering through WhatsApp.</p>
 </div>
+
 <div class="item">
 <div class="symbol">⚙️</div>
 <h3>Software Expertise</h3>
@@ -215,6 +238,46 @@ section{padding:48px 6%}
 </div>
 </section>
 
+<!-- ACCOUNT -->
+<section class="account-section" id="account">
+<div class="heading">
+<h2>Customer Account</h2>
+<p>Create an account or log in to HUSSAIN GSM</p>
+</div>
+
+<div class="auth-box">
+
+<h2>HUSSAIN GSM</h2>
+<p class="description">Customer Login & Registration</p>
+
+<div id="authForms">
+<input id="authEmail" type="email" placeholder="Email Address" autocomplete="email">
+
+<input id="authPassword" type="password" placeholder="Password (minimum 6 characters)" autocomplete="current-password">
+
+<button class="btn" type="button" id="registerBtn">Create Account</button>
+
+<button class="btn btn2" type="button" id="loginBtn">Login</button>
+
+<button class="btn btn2" type="button" id="resetBtn">Forgot Password?</button>
+</div>
+
+<div id="loggedIn" class="hidden">
+<div class="user-status">
+You are logged in as:
+<p id="userEmail"></p>
+</div>
+<button class="btn" type="button" id="logoutBtn">Logout</button>
+</div>
+
+<p id="authMessage" class="auth-message" aria-live="polite">
+Loading account system...
+</p>
+
+</div>
+</section>
+
+<!-- CONTACT -->
 <section class="contact" id="contact">
 <div class="heading">
 <h2>Contact HUSSAIN GSM</h2>
@@ -232,33 +295,188 @@ section{padding:48px 6%}
 <p>Professional Mobile Software Solutions</p>
 </footer>
 
+<!-- SUPABASE LIBRARY -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
 <script>
+// SUPABASE CONNECTION
+const SUPABASE_URL = "https://wsizjbixqbxqtcklrgag.supabase.co";
+
+// Put your exact Supabase Publishable key here:
+const SUPABASE_KEY = "sb_publishable__s37ceKdemYCUSbL3ZHQQQ_hCA0_5U9";
+
+let db = null;
+
+const message = document.getElementById("authMessage");
+
+function showMessage(text) {
+  message.textContent = text;
+}
+
+function setLoading(loading) {
+  document.querySelectorAll("#authForms button").forEach(button => {
+    button.disabled = loading;
+  });
+}
+
+function updateAccount(user) {
+  const forms = document.getElementById("authForms");
+  const loggedIn = document.getElementById("loggedIn");
+
+  if (user) {
+    forms.classList.add("hidden");
+    loggedIn.classList.remove("hidden");
+    document.getElementById("userEmail").textContent = user.email;
+    showMessage("Welcome to HUSSAIN GSM!");
+  } else {
+    forms.classList.remove("hidden");
+    loggedIn.classList.add("hidden");
+    showMessage("Please create an account or log in.");
+  }
+}
+
+// REGISTER
+async function registerUser() {
+  const email = document.getElementById("authEmail").value.trim();
+  const password = document.getElementById("authPassword").value;
+
+  if (!email || password.length < 6) {
+    showMessage("Enter a valid email and password with at least 6 characters.");
+    return;
+  }
+
+  setLoading(true);
+
+  try {
+    const { data, error } = await db.auth.signUp({
+      email: email,
+      password: password
+    });
+
+    if (error) throw error;
+
+    if (data.session) {
+      showMessage("Account created successfully!");
+      updateAccount(data.user);
+    } else {
+      showMessage("Registration successful. Please check your email to confirm your account.");
+    }
+
+  } catch (error) {
+    showMessage(error.message);
+  } finally {
+    setLoading(false);
+  }
+}
+
+// LOGIN
+async function loginUser() {
+  const email = document.getElementById("authEmail").value.trim();
+  const password = document.getElementById("authPassword").value;
+
+  if (!email || !password) {
+    showMessage("Please enter your email and password.");
+    return;
+  }
+
+  setLoading(true);
+
+  try {
+    const { data, error } = await db.auth.signInWithPassword({
+      email: email,
+      password: password
+    });
+
+    if (error) throw error;
+
+    updateAccount(data.user);
+
+  } catch (error) {
+    showMessage(error.message);
+  } finally {
+    setLoading(false);
+  }
+}
+
+// PASSWORD RESET
+async function resetPassword() {
+  const email = document.getElementById("authEmail").value.trim();
+
+  if (!email) {
+    showMessage("Enter your email address first.");
+    return;
+  }
+
+  setLoading(true);
+
+  try {
+    const { error } = await db.auth.resetPasswordForEmail(email, {
+      redirectTo: window.location.origin
+    });
+
+    if (error) throw error;
+
+    showMessage("Password reset email requested. Check your inbox.");
+
+  } catch (error) {
+    showMessage(error.message);
+  } finally {
+    setLoading(false);
+  }
+}
+
+// LOGOUT
+async function logoutUser() {
+  try {
+    const { error } = await db.auth.signOut();
+    if (error) throw error;
+    updateAccount(null);
+  } catch (error) {
+    showMessage(error.message);
+  }
+}
+
+// BUTTON EVENTS
+document.getElementById("registerBtn").addEventListener("click", registerUser);
+document.getElementById("loginBtn").addEventListener("click", loginUser);
+document.getElementById("resetBtn").addEventListener("click", resetPassword);
+document.getElementById("logoutBtn").addEventListener("click", logoutUser);
+
+// SEARCH
 const search = document.getElementById("search");
 const products = document.querySelectorAll(".product");
 
-search.addEventListener("input", function(){
- const value = this.value.toLowerCase().trim();
- products.forEach(function(product){
-  product.style.display =
-   product.dataset.search.includes(value) ||
-   product.innerText.toLowerCase().includes(value)
-   ? "" : "none";
- });
+search.addEventListener("input", function() {
+  const value = this.value.toLowerCase().trim();
+
+  products.forEach(function(product) {
+    product.style.display =
+      product.dataset.search.includes(value) ||
+      product.innerText.toLowerCase().includes(value)
+      ? "" : "none";
+  });
 });
+
+// START SUPABASE
+if (window.supabase && SUPABASE_KEY !== "PASTE_YOUR_SUPABASE_PUBLISHABLE_KEY_HERE") {
+  db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
+  db.auth.getSession().then(({ data, error }) => {
+    if (error) {
+      showMessage(error.message);
+      return;
+    }
+    updateAccount(data.session ? data.session.user : null);
+  });
+
+  db.auth.onAuthStateChange((event, session) => {
+    updateAccount(session ? session.user : null);
+  });
+
+} else {
+  showMessage("Supabase key is missing or the connection library failed to load.");
+}
 </script>
 
-</body><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
-<script>
-const SUPABASE_URL = "https://wsizjbixqbxqtcklrgag.supabase.co";
-
-const SUPABASE_KEY = "sb_publishable__s37ceKdemYCUSbL3ZHQQQ_hCA0_5U9";
-
-const db = supabase.createClient(
-    SUPABASE_URL,
-    SUPABASE_KEY
-);
-
-console.log("HUSSAIN GSM Supabase Connected");
-</script>
+</body>
 </html>
