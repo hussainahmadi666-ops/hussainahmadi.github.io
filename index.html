@@ -247,5 +247,18 @@ search.addEventListener("input", function(){
 });
 </script>
 
-</body>
+</body><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL = "https://wsizjbixqbxqtcklrgag.supabase.co";
+
+const SUPABASE_KEY = "sb_publishable__s37ceKdemYCUSbL3ZHQQQ_hCA0_5U9";
+
+const db = supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+);
+
+console.log("HUSSAIN GSM Supabase Connected");
+</script>
 </html>
