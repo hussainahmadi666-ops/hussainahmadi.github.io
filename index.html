@@ -5,205 +5,345 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080e1c">
-<meta name="description" content="HUSSAIN GSM - Professional Mobile Software Tools and Services">
+<meta name="description" content="HUSSAIN GSM Professional Mobile Software Store">
 <title>HUSSAIN GSM | Professional Software Store</title>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
 <style>
 :root{
- --bg:#080e1c;
- --panel:#101a2d;
- --panel2:#14223a;
- --blue:#2589ff;
- --cyan:#24d5ff;
- --white:#f3f7ff;
- --muted:#8fa4c3;
- --border:rgba(255,255,255,.09);
+--bg:#080e1c;
+--panel:#101a2d;
+--panel2:#14233b;
+--blue:#2589ff;
+--cyan:#24d5ff;
+--white:#f3f7ff;
+--muted:#8fa4c3;
+--border:rgba(255,255,255,.09);
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
- background:var(--bg);
- color:var(--white);
- font-family:Arial,Helvetica,sans-serif;
- line-height:1.6;
+background:var(--bg);
+color:var(--white);
+font-family:Arial,Helvetica,sans-serif;
+line-height:1.6;
 }
 button,input{font:inherit}
 a{text-decoration:none;color:inherit}
 .container{width:92%;max-width:1200px;margin:auto}
+
 header{
- position:sticky;top:0;z-index:100;
- background:rgba(8,14,28,.94);
- backdrop-filter:blur(16px);
- border-bottom:1px solid var(--border);
+position:sticky;top:0;z-index:100;
+background:rgba(8,14,28,.96);
+backdrop-filter:blur(16px);
+border-bottom:1px solid var(--border);
 }
 .nav{
- min-height:76px;display:flex;align-items:center;
- justify-content:space-between;gap:15px;
+min-height:76px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:15px;
 }
 .logo{font-size:23px;font-weight:900;letter-spacing:1px}
 .logo span{color:var(--cyan)}
 .navlinks{display:flex;gap:24px;align-items:center}
 .navlinks a{font-size:14px;color:#c5d2e8}
 .navlinks a:hover{color:var(--cyan)}
+
 .btn{
- border:0;border-radius:9px;padding:11px 17px;
- font-weight:bold;cursor:pointer;transition:.2s;
+border:0;border-radius:9px;
+padding:11px 17px;
+font-weight:bold;cursor:pointer;
+transition:.2s;
 }
 .btn:hover{transform:translateY(-2px)}
-.primary{background:linear-gradient(120deg,#1677ed,#19c9ee);color:white}
-.secondary{background:#1b2b45;color:white;border:1px solid var(--border)}
+.primary{
+background:linear-gradient(120deg,#1677ed,#19c9ee);
+color:white;
+}
+.secondary{
+background:#1b2b45;
+color:white;
+border:1px solid var(--border);
+}
+
 .hero{
- min-height:480px;display:flex;align-items:center;
- background:
- radial-gradient(ellipse at 80% 20%,rgba(22,125,255,.24),transparent 45%),
- linear-gradient(120deg,#0a1428,#0b1b32);
- border-bottom:1px solid var(--border);
+min-height:480px;
+display:flex;
+align-items:center;
+background:
+radial-gradient(ellipse at 80% 20%,rgba(22,125,255,.24),transparent 45%),
+linear-gradient(120deg,#0a1428,#0b1b32);
+border-bottom:1px solid var(--border);
 }
 .hero-content{max-width:720px;padding:85px 0}
 .eyebrow{
- color:var(--cyan);font-size:12px;font-weight:bold;
- letter-spacing:3px;text-transform:uppercase;
+color:var(--cyan);
+font-size:12px;
+font-weight:bold;
+letter-spacing:3px;
+text-transform:uppercase;
 }
-.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.08;margin:18px 0}
+.hero h1{
+font-size:clamp(38px,7vw,68px);
+line-height:1.08;
+margin:18px 0;
+}
 .hero h1 span{
- background:linear-gradient(90deg,#28a0ff,#42e4ed);
- -webkit-background-clip:text;background-clip:text;color:transparent;
+background:linear-gradient(90deg,#28a0ff,#42e4ed);
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
 }
-.hero p{color:#a8b9d1;font-size:17px;max-width:570px;margin-bottom:28px}
+.hero p{
+color:#a8b9d1;
+font-size:17px;
+max-width:570px;
+margin-bottom:28px;
+}
 .hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
+
 .stats{
- display:grid;grid-template-columns:repeat(3,1fr);
- gap:12px;margin-top:35px;max-width:560px
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:12px;
+margin-top:35px;
+max-width:560px;
 }
-.stat{padding:14px;background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:12px}
-.stat strong{display:block;color:var(--cyan);font-size:21px}
+.stat{
+padding:14px;
+background:rgba(255,255,255,.04);
+border:1px solid var(--border);
+border-radius:12px;
+}
+.stat strong{
+display:block;
+color:var(--cyan);
+font-size:21px;
+}
 .stat small{color:var(--muted)}
+
 section{padding:65px 0}
 .section-head{text-align:center;margin-bottom:30px}
 .section-head h2{font-size:32px}
 .section-head p{color:var(--muted);margin-top:7px}
 .section-head h2 span{color:var(--cyan)}
+
 .features{
- display:grid;grid-template-columns:repeat(4,1fr);
- gap:14px;margin-top:-1px
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:14px;
 }
 .feature{
- background:var(--panel);border:1px solid var(--border);
- padding:22px;border-radius:14px;
+background:var(--panel);
+border:1px solid var(--border);
+padding:22px;
+border-radius:14px;
 }
 .feature .symbol{font-size:28px;margin-bottom:10px}
 .feature h3{font-size:16px;margin-bottom:5px}
 .feature p{color:var(--muted);font-size:13px}
+
 .store{background:#0a1222}
 .toolbar{
- display:flex;gap:12px;justify-content:space-between;
- flex-wrap:wrap;margin-bottom:24px
+display:flex;
+gap:12px;
+justify-content:space-between;
+flex-wrap:wrap;
+margin-bottom:24px;
 }
 .search{
- flex:1;min-width:210px;background:var(--panel);
- color:white;border:1px solid var(--border);
- border-radius:10px;padding:13px 16px;outline:none;
+flex:1;
+min-width:210px;
+background:var(--panel);
+color:white;
+border:1px solid var(--border);
+border-radius:10px;
+padding:13px 16px;
+outline:none;
 }
 .search:focus{border-color:var(--blue)}
 .filters{display:flex;gap:8px;flex-wrap:wrap}
 .filter{
- padding:10px 14px;border-radius:8px;
- background:var(--panel);border:1px solid var(--border);
- color:#c2d2e8;cursor:pointer;font-size:13px;
+padding:10px 14px;
+border-radius:8px;
+background:var(--panel);
+border:1px solid var(--border);
+color:#c2d2e8;
+cursor:pointer;
+font-size:13px;
 }
-.filter.active{background:#176ed4;color:white;border-color:#278aff}
+.filter.active{
+background:#176ed4;
+color:white;
+border-color:#278aff;
+}
 .product-grid{
- display:grid;grid-template-columns:repeat(3,1fr);gap:17px
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:17px;
 }
 .product{
- position:relative;background:linear-gradient(145deg,#14233b,#0e192c);
- border:1px solid var(--border);border-radius:15px;
- padding:21px;display:flex;flex-direction:column;
- min-height:225px;transition:.25s;
+background:linear-gradient(145deg,#14233b,#0e192c);
+border:1px solid var(--border);
+border-radius:15px;
+padding:21px;
+display:flex;
+flex-direction:column;
+min-height:225px;
+transition:.25s;
 }
 .product:hover{
- transform:translateY(-5px);
- border-color:rgba(36,213,255,.5);
- box-shadow:0 12px 35px rgba(0,0,0,.2)
+transform:translateY(-5px);
+border-color:rgba(36,213,255,.5);
+box-shadow:0 12px 35px rgba(0,0,0,.2);
 }
 .product-icon{
- width:45px;height:45px;border-radius:12px;
- display:grid;place-items:center;
- background:rgba(37,137,255,.14);font-size:23px;
- margin-bottom:14px
+width:45px;
+height:45px;
+border-radius:12px;
+display:grid;
+place-items:center;
+background:rgba(37,137,255,.14);
+font-size:23px;
+margin-bottom:14px;
 }
-.product h3{font-size:16px;line-height:1.5;margin-bottom:12px}
+.product h3{
+font-size:16px;
+line-height:1.5;
+margin-bottom:12px;
+}
 .product-bottom{
- margin-top:auto;padding-top:16px;
- display:flex;align-items:center;justify-content:space-between;gap:8px
+margin-top:auto;
+padding-top:16px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:8px;
 }
-.price{font-size:22px;color:var(--cyan);font-weight:900}
+.price{
+font-size:22px;
+color:var(--cyan);
+font-weight:900;
+}
 .order{
- background:linear-gradient(120deg,#1478ed,#1bc4e6);
- color:white;border:0;padding:10px 13px;
- border-radius:8px;font-weight:bold;cursor:pointer;
+background:linear-gradient(120deg,#1478ed,#1bc4e6);
+color:white;
+border:0;
+padding:10px 13px;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
 }
-.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px}
+.empty{
+grid-column:1/-1;
+text-align:center;
+color:var(--muted);
+padding:40px;
+}
+
 .account-section{background:#0c1526}
 .account-box{
- max-width:720px;margin:auto;padding:28px;
- background:var(--panel);border:1px solid var(--border);
- border-radius:16px;text-align:center
+max-width:720px;
+margin:auto;
+padding:28px;
+background:var(--panel);
+border:1px solid var(--border);
+border-radius:16px;
+text-align:center;
 }
 .account-box p{color:var(--muted);margin:10px 0 20px}
 .account-box button{margin:5px}
+
 footer{
- background:#060b15;padding:35px 0;
- border-top:1px solid var(--border);text-align:center
+background:#060b15;
+padding:35px 0;
+border-top:1px solid var(--border);
+text-align:center;
 }
 footer .logo{margin-bottom:10px}
 footer p{font-size:13px;color:var(--muted)}
-.footer-links{display:flex;justify-content:center;gap:20px;margin:15px 0;color:#b8c8df;font-size:13px}
+.footer-links{
+display:flex;
+justify-content:center;
+gap:20px;
+margin:15px 0;
+color:#b8c8df;
+font-size:13px;
+}
+
 .modal{
- position:fixed;inset:0;background:rgba(0,0,0,.8);
- display:none;align-items:center;justify-content:center;
- z-index:200;padding:15px
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.8);
+display:none;
+align-items:center;
+justify-content:center;
+z-index:200;
+padding:15px;
 }
 .modal.show{display:flex}
 .modal-box{
- background:#111e33;border:1px solid var(--border);
- padding:28px;border-radius:16px;width:100%;max-width:400px;
+background:#111e33;
+border:1px solid var(--border);
+padding:28px;
+border-radius:16px;
+width:100%;
+max-width:400px;
 }
 .modal-box h2{margin-bottom:15px}
 .modal-box input{
- width:100%;padding:13px;margin:8px 0;
- background:#091426;border:1px solid var(--border);
- border-radius:8px;color:white;outline:none
+width:100%;
+padding:13px;
+margin:8px 0;
+background:#091426;
+border:1px solid var(--border);
+border-radius:8px;
+color:white;
+outline:none;
 }
 .modal-box button{width:100%;margin-top:10px}
 .close{
- float:right;background:none;color:white;border:0;
- font-size:23px;cursor:pointer
+float:right;
+background:none;
+color:white;
+border:0;
+font-size:23px;
+cursor:pointer;
 }
-#authMessage{font-size:13px;color:var(--cyan);margin-top:12px}
+#authMessage{
+font-size:13px;
+color:var(--cyan);
+margin-top:12px;
+}
+
 @media(max-width:850px){
- .product-grid{grid-template-columns:repeat(2,1fr)}
- .features{grid-template-columns:repeat(2,1fr)}
- .navlinks{gap:12px}
+.product-grid{grid-template-columns:repeat(2,1fr)}
+.features{grid-template-columns:repeat(2,1fr)}
+.navlinks{gap:12px}
 }
 @media(max-width:560px){
- .nav{flex-wrap:wrap;padding:13px 0}
- .logo{font-size:20px}
- .navlinks{width:100%;justify-content:space-between;gap:8px}
- .navlinks a{font-size:12px}
- .nav .btn{padding:9px 12px;font-size:12px}
- .hero{min-height:420px}
- .hero-content{padding:65px 0}
- .hero p{font-size:15px}
- .stats{gap:7px}
- .stat{padding:10px}
- .stat strong{font-size:17px}
- .product-grid{grid-template-columns:1fr}
- .features{grid-template-columns:1fr 1fr}
- .section-head h2{font-size:26px}
- section{padding:48px 0}
+.nav{flex-wrap:wrap;padding:13px 0}
+.logo{font-size:20px}
+.navlinks{
+width:100%;
+justify-content:space-between;
+gap:8px;
+}
+.navlinks a{font-size:12px}
+.nav .btn{padding:9px 12px;font-size:12px}
+.hero{min-height:420px}
+.hero-content{padding:65px 0}
+.hero p{font-size:15px}
+.stats{gap:7px}
+.stat{padding:10px}
+.stat strong{font-size:17px}
+.product-grid{grid-template-columns:1fr}
+.features{grid-template-columns:1fr 1fr}
+.section-head h2{font-size:26px}
+section{padding:48px 0}
 }
 </style>
 </head>
@@ -211,323 +351,410 @@ footer p{font-size:13px;color:var(--muted)}
 <body>
 
 <header>
- <div class="container nav">
-  <a class="logo" href="#home">HUSSAIN<span> GSM</span></a>
-  <nav class="navlinks">
-   <a href="#home">Home</a>
-   <a href="#services">Services</a>
-   <a href="#shop">Shop</a>
-   <a href="#contact">Contact</a>
-  </nav>
-  <button class="btn primary" onclick="openAuth()">My Account</button>
- </div>
+<div class="container nav">
+<a class="logo" href="#home">HUSSAIN<span> GSM</span></a>
+<nav class="navlinks">
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#shop">Shop</a>
+<a href="#contact">Contact</a>
+</nav>
+<button class="btn primary" onclick="openAuth()">My Account</button>
+</div>
 </header>
 
 <main>
+
 <section class="hero" id="home">
- <div class="container">
-  <div class="hero-content">
-   <div class="eyebrow">Professional Mobile Software Store</div>
-   <h1>WELCOME TO <span>HUSSAIN GSM</span></h1>
-   <p>
-    Your trusted destination for mobile software solutions,
-    FRP services, activation tools and professional credits.
-   </p>
-   <div class="hero-buttons">
-    <a href="#shop" class="btn primary">Explore Products →</a>
-    <a href="#services" class="btn secondary">Our Services</a>
-   </div>
-   <div class="stats">
-    <div class="stat"><strong>16+</strong><small>Products</small></div>
-    <div class="stat"><strong>24/7</strong><small>Online Support</small></div>
-    <div class="stat"><strong>Pro</strong><small>Mobile Solutions</small></div>
-   </div>
-  </div>
- </div>
+<div class="container">
+<div class="hero-content">
+<div class="eyebrow">Professional Mobile Software Store</div>
+<h1>WELCOME TO <span>HUSSAIN GSM</span></h1>
+<p>
+Your trusted destination for mobile software solutions,
+FRP services, activation tools and professional credits.
+</p>
+<div class="hero-buttons">
+<a href="#shop" class="btn primary">Explore Products →</a>
+<a href="#services" class="btn secondary">Our Services</a>
+</div>
+<div class="stats">
+<div class="stat"><strong>16+</strong><small>Products</small></div>
+<div class="stat"><strong>24/7</strong><small>Online Support</small></div>
+<div class="stat"><strong>PRO</strong><small>Mobile Solutions</small></div>
+</div>
+</div>
+</div>
 </section>
 
 <section id="services">
- <div class="container">
-  <div class="section-head">
-   <h2>Our <span>Services</span></h2>
-   <p>Professional mobile software solutions</p>
-  </div>
-  <div class="features">
-   <div class="feature">
-    <div class="symbol">📱</div>
-    <h3>Samsung Solutions</h3>
-    <p>Samsung software and FRP services.</p>
-   </div>
-   <div class="feature">
-    <div class="symbol">🍎</div>
-    <h3>iPhone Solutions</h3>
-    <p>iPhone software support and services.</p>
-   </div>
-   <div class="feature">
-    <div class="symbol">🔓</div>
-    <h3>FRP & Unlock</h3>
-    <p>Professional unlocking solutions.</p>
-   </div>
-   <div class="feature">
-    <div class="symbol">⚙️</div>
-    <h3>Firmware & Tools</h3>
-    <p>Firmware flashing and software tools.</p>
-   </div>
-  </div>
- </div>
+<div class="container">
+<div class="section-head">
+<h2>Our <span>Services</span></h2>
+<p>Professional mobile software solutions</p>
+</div>
+<div class="features">
+
+<div class="feature">
+<div class="symbol">📱</div>
+<h3>Samsung Solutions</h3>
+<p>Samsung software and FRP services.</p>
+</div>
+
+<div class="feature">
+<div class="symbol">🍎</div>
+<h3>iPhone Solutions</h3>
+<p>iPhone software support and services.</p>
+</div>
+
+<div class="feature">
+<div class="symbol">🔓</div>
+<h3>FRP & Unlock</h3>
+<p>Professional unlocking solutions.</p>
+</div>
+
+<div class="feature">
+<div class="symbol">⚙️</div>
+<h3>Firmware & Tools</h3>
+<p>Firmware flashing and software tools.</p>
+</div>
+
+</div>
+</div>
 </section>
 
 <section class="store" id="shop">
- <div class="container">
-  <div class="section-head">
-   <div class="eyebrow">Official Software Store</div>
-   <h2>HUSSAIN <span>GSM SHOP</span></h2>
-   <p>Choose your product and send your order</p>
-  </div>
+<div class="container">
 
-  <div class="toolbar">
-   <input class="search" id="search" placeholder="Search products..." oninput="renderProducts()">
-   <div class="filters">
-    <button class="filter active" onclick="setFilter('All',this)">All</button>
-    <button class="filter" onclick="setFilter('Samsung',this)">Samsung</button>
-    <button class="filter" onclick="setFilter('Android',this)">Android</button>
-    <button class="filter" onclick="setFilter('Cheetah',this)">Cheetah</button>
-    <button class="filter" onclick="setFilter('iPhone',this)">iPhone</button>
-    <button class="filter" onclick="setFilter('Other',this)">Other</button>
-   </div>
-  </div>
+<div class="section-head">
+<div class="eyebrow">Official Software Store</div>
+<h2>HUSSAIN <span>GSM SHOP</span></h2>
+<p>Choose your product and send your order</p>
+</div>
 
-  <div class="product-grid" id="products"></div>
- </div>
+<div class="toolbar">
+<input
+class="search"
+id="search"
+placeholder="Search products..."
+oninput="renderProducts()"
+>
+<div class="filters">
+<button class="filter active" onclick="setFilter('All',this)">All</button>
+<button class="filter" onclick="setFilter('Samsung',this)">Samsung</button>
+<button class="filter" onclick="setFilter('Android',this)">Android</button>
+<button class="filter" onclick="setFilter('Cheetah',this)">Cheetah</button>
+<button class="filter" onclick="setFilter('iPhone',this)">iPhone</button>
+<button class="filter" onclick="setFilter('Other',this)">Other</button>
+</div>
+</div>
+
+<div class="product-grid" id="products"></div>
+
+</div>
 </section>
 
 <section class="account-section" id="account">
- <div class="container">
-  <div class="section-head">
-   <h2>Customer <span>Account</span></h2>
-   <p>Sign in to access your account</p>
-  </div>
-  <div class="account-box">
-   <h3 id="accountTitle">Welcome to HUSSAIN GSM</h3>
-   <p id="accountText">Create your account or sign in with your email.</p>
-   <button class="btn primary" onclick="openAuth()">Login / Register</button>
-   <button class="btn secondary" id="logoutBtn" onclick="logout()" style="display:none">Logout</button>
-  </div>
- </div>
+<div class="container">
+<div class="section-head">
+<h2>Customer <span>Account</span></h2>
+<p>Sign in to access your account</p>
+</div>
+
+<div class="account-box">
+<h3 id="accountTitle">Welcome to HUSSAIN GSM</h3>
+<p id="accountText">Create your account or sign in with your email.</p>
+<button class="btn primary" onclick="openAuth()">Login / Register</button>
+<button class="btn secondary" id="logoutBtn" onclick="logout()" style="display:none">Logout</button>
+</div>
+
+</div>
 </section>
 
 <section id="contact">
- <div class="container">
-  <div class="section-head">
-   <h2>Contact <span>Us</span></h2>
-   <p>We are ready to help you</p>
-  </div>
-  <div class="account-box">
-   <div style="font-size:35px">💬</div>
-   <h3>HUSSAIN GSM Support</h3>
-   <p>For orders, product information and support contact us on WhatsApp.</p>
-   <button class="btn primary" onclick="contactWhatsApp()">Contact on WhatsApp</button>
-  </div>
- </div>
+<div class="container">
+<div class="section-head">
+<h2>Contact <span>Us</span></h2>
+<p>We are ready to help you</p>
+</div>
+
+<div class="account-box">
+<div style="font-size:35px">💬</div>
+<h3>HUSSAIN GSM Support</h3>
+<p>For orders, product information and support contact us on WhatsApp.</p>
+<button class="btn primary" onclick="contactWhatsApp()">Contact on WhatsApp</button>
+</div>
+
+</div>
 </section>
+
 </main>
 
 <footer>
- <div class="container">
-  <div class="logo">HUSSAIN<span style="color:var(--cyan)"> GSM</span></div>
-  <p>Professional Mobile Software Solutions</p>
-  <div class="footer-links">
-   <a href="#home">Home</a>
-   <a href="#shop">Shop</a>
-   <a href="#contact">Support</a>
-  </div>
-  <p>© 2026 HUSSAIN GSM. All Rights Reserved.</p>
- </div>
+<div class="container">
+<div class="logo">HUSSAIN<span style="color:var(--cyan)"> GSM</span></div>
+<p>Professional Mobile Software Solutions</p>
+<div class="footer-links">
+<a href="#home">Home</a>
+<a href="#shop">Shop</a>
+<a href="#contact">Support</a>
+</div>
+<p>© 2026 HUSSAIN GSM. All Rights Reserved.</p>
+</div>
 </footer>
 
 <div class="modal" id="authModal">
- <div class="modal-box">
-  <button class="close" onclick="closeAuth()">×</button>
-  <h2 id="authTitle">Customer Login</h2>
-  <input id="email" type="email" placeholder="Email Address">
-  <input id="password" type="password" placeholder="Password">
-  <button class="btn primary" onclick="login()">Login</button>
-  <button class="btn secondary" onclick="register()">Create Account</button>
-  <button class="btn secondary" onclick="resetPassword()">Forgot Password?</button>
-  <p id="authMessage"></p>
- </div>
+<div class="modal-box">
+<button class="close" onclick="closeAuth()">×</button>
+<h2>Customer Login</h2>
+
+<input id="email" type="email" placeholder="Email Address">
+<input id="password" type="password" placeholder="Password">
+
+<button class="btn primary" onclick="login()">Login</button>
+<button class="btn secondary" onclick="register()">Create Account</button>
+<button class="btn secondary" onclick="resetPassword()">Forgot Password?</button>
+
+<p id="authMessage"></p>
+</div>
 </div>
 
 <script>
+
 // SUPABASE CONNECTION
 const SUPABASE_URL = "https://wsizjbixqbxqtcklrgag.supabase.co";
 const SUPABASE_KEY = "sb_publishable__s37ceKdemYCUSbL3ZHQQQ_hCA0_5U9";
 
-const db = window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+const db = window.supabase.createClient(
+SUPABASE_URL,
+SUPABASE_KEY
+);
 
-// CHANGE THIS TO YOUR WHATSAPP NUMBER
-const WHATSAPP_NUMBER = "YOUR_WHATSAPP_NUMBER";
+// YOUR WHATSAPP NUMBER
+const WHATSAPP_NUMBER = "93792452021";
 
 // PRODUCTS
 const products = [
- {name:"Samsung FRP Higher Model - Source #3",price:"24.99",cat:"Samsung"},
- {name:"Samsung FRP Work ID Level 1 - Source #3",price:"14.99",cat:"Samsung"},
- {name:"Android Root Tool (ART) - 6 Months",price:"23.69",cat:"Android"},
- {name:"Android Root Tool (ART) - 1 Year",price:"39.99",cat:"Android"},
- {name:"Cheetah Tool PRO - 1 Year",price:"49.49",cat:"Cheetah"},
- {name:"Sim Killer Pro Tool Credit",price:"0.949",cat:"Other"},
- {name:"Cheetah Tool / PRO Credit",price:"0.949",cat:"Cheetah"},
- {name:"Cheetah Tool PRO - 6 Months",price:"39.99",cat:"Cheetah"},
- {name:"Cheetah Tool PRO - 3 Months",price:"29.99",cat:"Cheetah"},
- {name:"Knoxvanguard.app Code - 1 Device",price:"1.99",cat:"Other"},
- {name:"Xiaomi Fix Pro - Existing User",price:"0.972",cat:"Other"},
- {name:"TR Tools Pro - 1 Year (Old Account Extend)",price:"64.99",cat:"Other"},
- {name:"TR Tools Pro - 1 Year (New Account)",price:"64.99",cat:"Other"},
- {name:"AldazRActivator Premium - Hello A12/A13, iPad Pro 11 1st Gen Cellular",price:"4.98",cat:"iPhone"},
- {name:"AldazRActivator Premium - Hello A12/A13, iPad Pro 12.9 3rd Gen",price:"4.98",cat:"iPhone"},
- {name:"UnlockTool - 1 Year",price:"45.00",cat:"Other"}
+
+{name:"Samsung FRP Higher Model - Source #3",price:"24.99",cat:"Samsung"},
+
+{name:"Samsung FRP Work ID Level 1 - Source #3",price:"14.99",cat:"Samsung"},
+
+{name:"Android Root Tool (ART) - 6 Months",price:"23.69",cat:"Android"},
+
+{name:"Android Root Tool (ART) - 1 Year",price:"39.99",cat:"Android"},
+
+{name:"Cheetah Tool PRO - 1 Year",price:"49.49",cat:"Cheetah"},
+
+{name:"Sim Killer Pro Tool Credit",price:"0.949",cat:"Other"},
+
+{name:"Cheetah Tool / PRO Credit",price:"0.949",cat:"Cheetah"},
+
+{name:"Cheetah Tool PRO - 6 Months",price:"39.99",cat:"Cheetah"},
+
+{name:"Cheetah Tool PRO - 3 Months",price:"29.99",cat:"Cheetah"},
+
+{name:"Knoxvanguard.app Code - 1 Device",price:"1.99",cat:"Other"},
+
+{name:"Xiaomi Fix Pro - Existing User",price:"0.972",cat:"Other"},
+
+{name:"TR Tools Pro - 1 Year (Old Account Extend)",price:"64.99",cat:"Other"},
+
+{name:"TR Tools Pro - 1 Year (New Account)",price:"64.99",cat:"Other"},
+
+{name:"AldazRActivator Premium - Hello A12/A13, iPad Pro 11 1st Gen Cellular",price:"4.98",cat:"iPhone"},
+
+{name:"AldazRActivator Premium - Hello A12/A13, iPad Pro 12.9 3rd Gen",price:"4.98",cat:"iPhone"},
+
+{name:"UnlockTool - 1 Year",price:"45.00",cat:"Other"}
+
 ];
 
-let currentFilter = "All";
-
-function renderProducts(){
- const search = document.getElementById("search").value.toLowerCase();
- const list = products.filter(p =>
-  (currentFilter==="All" || p.cat===currentFilter) &&
-  p.name.toLowerCase().includes(search)
- );
-
- const box = document.getElementById("products");
- if(!list.length){
-  box.innerHTML='<div class="empty">No products found.</div>';
-  return;
- }
-
- box.innerHTML=list.map(p=>`
-  <article class="product">
-   <div class="product-icon">⚡</div>
-   <h3>${escapeHTML(p.name)}</h3>
-   <div class="product-bottom">
-    <div class="price">$${p.price}</div>
-    <button class="order" onclick="orderProduct('${encodeURIComponent(p.name)}','${p.price}')">
-     Order Now
-    </button>
-   </div>
-  </article>
- `).join("");
-}
+let currentFilter="All";
 
 function escapeHTML(value){
- return value.replace(/[&<>"']/g,c=>({
-  "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
- }[c]));
+return value.replace(/[&<>"']/g,c=>({
+"&":"&amp;",
+"<":"&lt;",
+">":"&gt;",
+'"':"&quot;",
+"'":"&#39;"
+}[c]));
+}
+
+function renderProducts(){
+
+const search=document.getElementById("search").value.toLowerCase();
+
+const list=products.filter(p=>
+(currentFilter==="All" || p.cat===currentFilter) &&
+p.name.toLowerCase().includes(search)
+);
+
+const box=document.getElementById("products");
+
+if(!list.length){
+box.innerHTML='<div class="empty">No products found.</div>';
+return;
+}
+
+box.innerHTML=list.map((p,index)=>`
+<article class="product">
+<div class="product-icon">⚡</div>
+<h3>${escapeHTML(p.name)}</h3>
+<div class="product-bottom">
+<div class="price">$${p.price}</div>
+<button class="order" onclick="orderProduct(${index})">Order Now</button>
+</div>
+</article>
+`).join("");
+
 }
 
 function setFilter(category,button){
- currentFilter=category;
- document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));
- button.classList.add("active");
- renderProducts();
+currentFilter=category;
+
+document.querySelectorAll(".filter").forEach(b=>{
+b.classList.remove("active");
+});
+
+button.classList.add("active");
+renderProducts();
 }
 
-function orderProduct(encodedName,price){
- const name=decodeURIComponent(encodedName);
- const message=
- `Hello HUSSAIN GSM!\nI want to order:\nProduct: ${name}\nPrice: $${price}\nPlease provide order details.`;
- openWhatsApp(message);
-}
-
+// WHATSAPP ORDER
 function openWhatsApp(message){
- if(WHATSAPP_NUMBER==="YOUR_WHATSAPP_NUMBER"){
-  alert("Please add your WhatsApp number in the website code first.");
-  return;
- }
- window.open("https://wa.me/"93792452021"?text="+encodeURIComponent(message),"_blank");
+const url="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message);
+window.open(url,"_blank");
+}
+
+function orderProduct(index){
+
+const product=products[index];
+
+const message=
+"Hello HUSSAIN GSM!\n"+
+"I want to order:\n"+
+"Product: "+product.name+"\n"+
+"Price: $"+product.price+"\n"+
+"Please provide order details.";
+
+openWhatsApp(message);
+
 }
 
 function contactWhatsApp(){
- openWhatsApp("Hello HUSSAIN GSM! I need support.");
+openWhatsApp("Hello HUSSAIN GSM! I need support.");
 }
 
 // AUTHENTICATION
 function openAuth(){
- document.getElementById("authModal").classList.add("show");
+document.getElementById("authModal").classList.add("show");
 }
+
 function closeAuth(){
- document.getElementById("authModal").classList.remove("show");
+document.getElementById("authModal").classList.remove("show");
 }
+
 function authMessage(message){
- document.getElementById("authMessage").textContent=message;
+document.getElementById("authMessage").textContent=message;
 }
 
 async function register(){
- const email=document.getElementById("email").value.trim();
- const password=document.getElementById("password").value;
- if(!email || password.length<6){
-  authMessage("Enter a valid email and password (at least 6 characters).");
-  return;
- }
- const {error}=await db.auth.signUp({email,password});
- if(error) authMessage(error.message);
- else authMessage("Registration successful! Check your email for verification.");
+
+const email=document.getElementById("email").value.trim();
+const password=document.getElementById("password").value;
+
+if(!email || password.length<6){
+authMessage("Enter a valid email and password (at least 6 characters).");
+return;
+}
+
+const {error}=await db.auth.signUp({email,password});
+
+if(error){
+authMessage(error.message);
+}else{
+authMessage("Registration successful! Check your email for verification.");
+}
+
 }
 
 async function login(){
- const email=document.getElementById("email").value.trim();
- const password=document.getElementById("password").value;
- const {data,error}=await db.auth.signInWithPassword({email,password});
- if(error) authMessage(error.message);
- else{
-  authMessage("Login successful!");
-  updateAccount(data.user);
-  setTimeout(closeAuth,900);
- }
+
+const email=document.getElementById("email").value.trim();
+const password=document.getElementById("password").value;
+
+const {data,error}=await db.auth.signInWithPassword({
+email,password
+});
+
+if(error){
+authMessage(error.message);
+}else{
+authMessage("Login successful!");
+updateAccount(data.user);
+setTimeout(closeAuth,900);
+}
+
 }
 
 async function resetPassword(){
- const email=document.getElementById("email").value.trim();
- if(!email){
-  authMessage("Enter your email address first.");
-  return;
- }
- const {error}=await db.auth.resetPasswordForEmail(email,{
-  redirectTo:window.location.origin
- });
- authMessage(error?error.message:"Password reset email sent.");
+
+const email=document.getElementById("email").value.trim();
+
+if(!email){
+authMessage("Enter your email address first.");
+return;
+}
+
+const {error}=await db.auth.resetPasswordForEmail(email,{
+redirectTo:window.location.origin
+});
+
+authMessage(error?error.message:"Password reset email sent.");
+
 }
 
 async function logout(){
- await db.auth.signOut();
- updateAccount(null);
+await db.auth.signOut();
+updateAccount(null);
 }
 
 function updateAccount(user){
- const title=document.getElementById("accountTitle");
- const info=document.getElementById("accountText");
- const logoutBtn=document.getElementById("logoutBtn");
 
- if(user){
-  title.textContent="Welcome, Customer!";
-  info.textContent="Signed in as "+user.email;
-  logoutBtn.style.display="inline-block";
- }else{
-  title.textContent="Welcome to HUSSAIN GSM";
-  info.textContent="Create your account or sign in with your email.";
-  logoutBtn.style.display="none";
- }
+const title=document.getElementById("accountTitle");
+const info=document.getElementById("accountText");
+const logoutBtn=document.getElementById("logoutBtn");
+
+if(user){
+title.textContent="Welcome, Customer!";
+info.textContent="Signed in as "+user.email;
+logoutBtn.style.display="inline-block";
+}else{
+title.textContent="Welcome to HUSSAIN GSM";
+info.textContent="Create your account or sign in with your email.";
+logoutBtn.style.display="none";
+}
+
 }
 
 async function checkSession(){
- const {data}=await db.auth.getSession();
- updateAccount(data.session?.user || null);
+
+const {data}=await db.auth.getSession();
+
+updateAccount(data.session?.user || null);
+
 }
 
 db.auth.onAuthStateChange((event,session)=>{
- updateAccount(session?.user || null);
+updateAccount(session?.user || null);
 });
 
 renderProducts();
 checkSession();
+
 </script>
+
 </body>
 </html>
