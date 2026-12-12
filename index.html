@@ -390,7 +390,7 @@ FRP services, activation tools and professional credits.
 <a href="https://t.me/hussain_Ahmadi721" target="_blank" rel="noopener noreferrer" class="btn telegram-btn">Telegram Support</a>
 </div>
 <div class="stats">
-<div class="stat"><strong>16+</strong><small>Products</small></div>
+<div class="stat"><strong>17+</strong><small>Products</small></div>
 <div class="stat"><strong>24/7</strong><small>Online Support</small></div>
 <div class="stat"><strong>PRO</strong><small>Mobile Solutions</small></div>
 </div>
@@ -454,6 +454,7 @@ oninput="renderProducts()"
 <button class="filter active" onclick="setFilter('All',this)">All</button>
 <button class="filter" onclick="setFilter('Samsung',this)">Samsung</button>
 <button class="filter" onclick="setFilter('Android',this)">Android</button>
+<button class="filter" onclick="setFilter('Xiaomi',this)">Xiaomi</button>
 <button class="filter" onclick="setFilter('Cheetah',this)">Cheetah</button>
 <button class="filter" onclick="setFilter('iPhone',this)">iPhone</button>
 <button class="filter" onclick="setFilter('Other',this)">Other</button>
@@ -582,6 +583,8 @@ const products = [
 
 {name:"AldazRActivator Premium - Hello A12/A13, iPad Pro 12.9 3rd Gen",price:"4.98",cat:"iPhone"},
 
+{name:"Xiaomi FRP BY HUSSAIN GSM",price:"2.00",cat:"Xiaomi"},
+
 {name:"UnlockTool - 1 Year",price:"45.00",cat:"Other"}
 
 ];
@@ -620,7 +623,7 @@ box.innerHTML=list.map((p,index)=>`
 <h3>${escapeHTML(p.name)}</h3>
 <div class="product-bottom">
 <div class="price">$${p.price}</div>
-<button class="order" onclick="orderProduct(${index})">Order Now</button>
+<button class="order" onclick="orderProduct(${products.indexOf(p)})">Order Now</button>
 </div>
 </article>
 `).join("");
